@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HDI Prediction</title>
+</head>
+<body>
+
+<h2>Human Development Index Prediction</h2>
+
+<form action="/predict" method="POST">
+
+    <label>Country:</label><br>
+    <input type="text" name="country"><br><br>
+
+    <label>Life Expectancy:</label><br>
+    <input type="text" name="life_expectancy"><br><br>
+
+    <label>Mean Years of Schooling:</label><br>
+    <input type="text" name="schooling"><br><br>
+
+    <label>Gross National Income:</label><br>
+    <input type="text" name="gni"><br><br>
+
+    <label>Internet Users:</label><br>
+    <input type="text" name="internet_users" required><br><br>
+
+    <input type="submit" value="Predict">
+
+</form>
+
+</body>
+</html>
